@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Handpad</string>
+<key>CFBundleIdentifier</key><string>org.example.nextap.offline-simulator</string>
+<key>CFBundleName</key><string>NexTap 离线模拟手柄</string>
+<key>CFBundleDisplayName</key><string>NexTap 离线模拟手柄</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+</dict></plist>
